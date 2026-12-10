@@ -1,0 +1,47 @@
+id,target,estimate_percent,raw_answer,model_id,cost_usd
+P001,banana,20,20,claude-opus-5-5,0.018748
+P003,Cereals,55,55,claude-opus-5-5,0.020932
+P005,roasted peanuts,97,97,claude-opus-5-5,0.016504
+P006,TYPICAL VALUES Energy Fat DARK CHOCOLATE CONTAINS COCOA SOLIDS,0,0,claude-opus-5-5,0.017280
+P008,Rapeseed Oil,70,"Heinz Seriously Good Mayonnaise is about 70% rapeseed oil (fat ~ 74g/100g).
+
+72",claude-opus-5-5,0.016856
+P009,Tomato,60,60,claude-opus-5-5,0.018256
+P010,pork,90,90,claude-opus-5-5,0.018572
+P017,Rice,8,8,claude-opus-5-5,0.020216
+P019,Fresh cream,39,39,claude-opus-5-5,0.018560
+P020,Mixed Seeds,8,8,claude-opus-5-5,0.020244
+P021,Strawberry Purée,5,5,claude-opus-5-5,0.018748
+P026,wheat,95,95,claude-opus-5-5,0.016832
+P036,fat-reduced cocoa powder,4.2,4.2,claude-opus-5-5,0.020276
+P037,green peas,1.5,1.5,claude-opus-5-5,0.019772
+P046,mozzarella,2.5,2.5,claude-opus-5-5,0.019860
+P054,Fennel Seeds,2,2,claude-opus-5-5,0.017448
+P059,vegetables,11,11,claude-opus-5-5,0.019840
+P063,maple syrup,4,4,claude-opus-5-5,0.020332
+P068,MIXED SEEDS,9,9,claude-opus-5-5,0.018620
+P069,Black Lentils,42,42,claude-opus-5-5,0.020804
+P071,Steamed,90,"90
+
+Note: ""Steamed"" isn't a separate ingredient. The list was likely split incorrectly from something like ""Steamed Natural Brown Basmati Rice… Steamed Natural Yellow & Red Quinoa (7%)…"". The 90% figure is my estimate for the steamed brown basmati rice component. It is not printed on the label.",claude-opus-5-5,0.031364
+P074,wheat flakes,72,72,claude-opus-5-5,0.020216
+P076,black pepper,2,2,claude-opus-5-5,0.018684
+P093,EXTRA VIRGIN OLIVE OIL,4,4,claude-opus-5-5,0.018656
+P107,Grains,4,4,claude-opus-5-5,0.021356
+P118,Triple Concentrated Tomato Purée,8,8,claude-opus-5-5,0.018284
+P122,corn,80,80,claude-opus-5-5,0.018448
+P132,Sunflower Oil,25,25,claude-opus-5-5,0.018460
+P133,Oat Flour,19,19,claude-opus-5-5,0.023136
+P138,Beans,49,49,claude-opus-5-5,0.020464
+P150,Sonnenblumenkerne,3,3,claude-opus-5-5,0.020256
+P157,mixed seeds,14,14,claude-opus-5-5,0.018640
+P161,Seed,15,15,claude-opus-5-5,0.020768
+P165,salt,1.3,1.3,claude-opus-5-5,0.017716
+P168,wheat flakes,20,20,claude-opus-5-5,0.020944
+P171,sourdough,10,10,claude-opus-5-5,0.022052
+P177,Wheat,95,95,claude-opus-5-5,0.016280
+P181,Cocoa Solids,3,3,claude-opus-5-5,0.020288
+P182,Haricot Beans,51,51,claude-opus-5-5,0.017352
+P192,pumpkin,20,20,claude-opus-5-5,0.016536
+P194,salt,0.6,0.6,claude-opus-5-5,0.018452
+P196,OAT Flakes,58,58,claude-opus-5-5,0.019576

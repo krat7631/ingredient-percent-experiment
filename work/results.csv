@@ -1,0 +1,43 @@
+id,position_group,other_percent,target,name,label,allowed_low,allowed_high,excluded,haiku_outside_allowed,sonnet_outside_allowed,opus_outside_allowed,rules,rules_pass,rules_abs_err,haiku,haiku_pass,haiku_abs_err,haiku_clipped,haiku_clipped_pass,haiku_clipped_abs_err,sonnet,sonnet_pass,sonnet_abs_err,sonnet_clipped,sonnet_clipped_pass,sonnet_clipped_abs_err,opus,opus_pass,opus_abs_err,opus_clipped,opus_clipped_pass,opus_clipped_abs_err
+P003,1st,declared,Cereals,Soft Bakes Blueberry,46.1,1.0,98.7,False,False,False,False,30.8,False,15.3,42.0,True,4.1,42.0,True,4.1,48.0,True,1.9,48.0,True,1.9,55.0,False,8.9,55.0,False,8.9
+P008,1st,declared,Rapeseed Oil,Seriously good mayonnaise,68.0,5.0,95.0,False,False,False,False,34.1,False,33.9,75.0,False,7.0,75.0,False,7.0,70.0,True,2.0,70.0,True,2.0,70.0,True,2.0,70.0,True,2.0
+P009,1st,declared,Tomato,SUN-RIPENED CHERRY TOMATO & BASIL,75.0,6.0,92.0,False,False,False,False,33.1,False,41.9,45.0,False,30.0,45.0,False,30.0,55.0,False,20.0,55.0,False,20.0,60.0,False,15.0,60.0,False,15.0
+P069,1st,declared,Black Lentils,Tomatoey Lentils,41.0,41.0,47.0,False,False,False,False,41.0,True,0.0,45.0,True,4.0,45.0,True,4.0,42.0,True,1.0,42.0,True,1.0,42.0,True,1.0,42.0,True,1.0
+P074,1st,declared,wheat flakes,FRUIT & FIBRE FRUITY CRUNCH,73.0,26.0,73.0,False,False,False,False,27.8,False,45.2,30.0,False,43.0,30.0,False,43.0,38.0,False,35.0,38.0,False,35.0,72.0,True,1.0,72.0,True,1.0
+P138,1st,declared,Beans,"Baked Beans in a Rich, Thick, Tomatoey Sauce",51.0,38.0,62.0,False,False,False,False,38.0,False,13.0,50.0,True,1.0,50.0,True,1.0,45.0,False,6.0,45.0,False,6.0,49.0,True,2.0,49.0,True,2.0
+P196,1st,declared,OAT Flakes,Super Nutty Granola,68.0,1.0,99.0,False,False,False,False,38.6,False,29.4,40.0,False,28.0,40.0,False,28.0,55.0,False,13.0,55.0,False,13.0,58.0,False,10.0,58.0,False,10.0
+P005,1st,none,roasted peanuts,Peanut Butter,95.0,0.0,100.0,False,False,False,False,54.5,False,40.5,96.5,True,1.5,96.5,True,1.5,97.0,True,2.0,97.0,True,2.0,97.0,True,2.0,97.0,True,2.0
+P010,1st,none,pork,unsmoked back bacon rashers,87.0,0.0,100.0,False,False,False,False,43.8,False,43.2,82.0,True,5.0,82.0,True,5.0,93.0,False,6.0,93.0,False,6.0,90.0,True,3.0,90.0,True,3.0
+P019,1st,none,Fresh cream,Vanilla Ice Cream,39.2,0.0,100.0,False,False,False,False,40.8,True,1.6,38.0,True,1.2,38.0,True,1.2,38.0,True,1.2,38.0,True,1.2,39.0,True,0.2,39.0,True,0.2
+P026,1st,none,wheat,Original Weetabix,95.0,0.0,100.0,False,False,False,False,35.3,False,59.7,94.0,True,1.0,94.0,True,1.0,95.0,True,0.0,95.0,True,0.0,95.0,True,0.0,95.0,True,0.0
+P122,1st,none,corn,Proper corn sea salt,85.0,0.0,100.0,False,False,False,False,54.5,False,30.5,88.0,True,3.0,88.0,True,3.0,74.0,False,11.0,74.0,False,11.0,80.0,True,5.0,80.0,True,5.0
+P177,1st,none,Wheat,Weetabix,95.0,0.0,100.0,False,False,False,False,35.3,False,59.7,94.0,True,1.0,94.0,True,1.0,95.0,True,0.0,95.0,True,0.0,95.0,True,0.0,95.0,True,0.0
+P182,1st,none,Haricot Beans,Organic baked beans,60.0,0.0,100.0,False,False,False,False,38.6,False,21.4,52.0,False,8.0,52.0,False,8.0,52.0,False,8.0,52.0,False,8.0,51.0,False,9.0,51.0,False,9.0
+P020,2nd-3rd,declared,Mixed Seeds,Seeded Sourdough Loaf,9.0,2.5,33.33,False,False,False,False,10.5,True,1.5,14.0,True,5.0,14.0,True,5.0,8.0,True,1.0,8.0,True,1.0,8.0,True,1.0,8.0,True,1.0
+P068,2nd-3rd,declared,MIXED SEEDS,Wholemeal Seeded Loaf,9.0,5.0,33.33,False,False,False,False,10.3,True,1.3,6.0,True,3.0,6.0,True,3.0,8.0,True,1.0,8.0,True,1.0,9.0,True,0.0,9.0,True,0.0
+P071,2nd-3rd,declared,Steamed,Wholegrain Basmati & Quinoa Rice,90.0,7.0,50.0,True,True,True,True,17.7,False,72.3,90.0,True,0.0,50.0,False,40.0,80.0,False,10.0,50.0,False,40.0,90.0,True,0.0,50.0,False,40.0
+P076,2nd-3rd,declared,black pepper,Cracked Black Pepper Crispbread,3.5,0.0,15.0,False,False,False,False,15.0,False,11.5,1.0,False,2.5,1.0,False,2.5,1.5,False,2.0,1.5,False,2.0,2.0,True,1.5,2.0,True,1.5
+P133,2nd-3rd,declared,Oat Flour,Multigrain Hoops Cereal,20.0,0.0,39.0,False,False,False,False,13.5,False,6.5,12.0,False,8.0,12.0,False,8.0,18.0,True,2.0,18.0,True,2.0,19.0,True,1.0,19.0,True,1.0
+P168,2nd-3rd,declared,wheat flakes,Three Nut Crunch,18.0,4.0,43.0,False,False,False,False,17.1,True,0.9,15.0,True,3.0,15.0,True,3.0,19.0,True,1.0,19.0,True,1.0,20.0,True,2.0,20.0,True,2.0
+P192,2nd-3rd,declared,pumpkin,The Pumpkin & Spinach,17.0,17.0,24.0,False,False,False,False,17.0,True,0.0,20.5,True,3.5,20.5,True,3.5,20.0,True,3.0,20.0,True,3.0,20.0,True,3.0,20.0,True,3.0
+P001,2nd-3rd,none,banana,fruit smoothie STRAWBERRIES BANANAS & APPLES,18.0,0.0,33.33,False,False,False,False,12.9,False,5.1,15.0,True,3.0,15.0,True,3.0,15.0,True,3.0,15.0,True,3.0,20.0,True,2.0,20.0,True,2.0
+P059,2nd-3rd,none,vegetables,VERY LOW SALT ORGANIC VEGETABLE STOCK CUBES,24.0,0.0,33.33,False,False,False,False,11.8,False,12.2,14.0,False,10.0,14.0,False,10.0,12.0,False,12.0,12.0,False,12.0,11.0,False,13.0,11.0,False,13.0
+P093,2nd-3rd,none,EXTRA VIRGIN OLIVE OIL,Ciabatta Rolls,3.0,0.0,33.33,False,False,False,False,12.9,False,9.9,3.0,True,0.0,3.0,True,0.0,4.0,True,1.0,4.0,True,1.0,4.0,True,1.0,4.0,True,1.0
+P118,2nd-3rd,none,Triple Concentrated Tomato Purée,Baked Beans in a rich tomato sauce,5.5,0.0,33.33,False,False,False,False,10.0,True,4.5,10.0,True,4.5,10.0,True,4.5,9.0,True,3.5,9.0,True,3.5,8.0,True,2.5,8.0,True,2.5
+P132,2nd-3rd,none,Sunflower Oil,ORIGINAL SALTED POTATO RINGS,24.0,0.0,33.33,False,False,False,False,12.9,False,11.1,22.5,True,1.5,22.5,True,1.5,20.0,True,4.0,20.0,True,4.0,25.0,True,1.0,25.0,True,1.0
+P157,2nd-3rd,none,mixed seeds,Superseed Farmhouse,16.0,0.0,33.33,False,False,False,False,10.5,False,5.5,11.0,True,5.0,11.0,True,5.0,10.0,False,6.0,10.0,False,6.0,14.0,True,2.0,14.0,True,2.0
+P161,2nd-3rd,none,Seed,Superloaf,41.0,0.0,33.33,True,False,False,False,10.7,False,30.3,4.5,False,36.5,4.5,False,36.5,6.0,False,35.0,6.0,False,35.0,15.0,False,26.0,15.0,False,26.0
+P037,4th+,declared,green peas,Sea Salt & Cider Vinegar Veggie Cakes,6.0,0.0,7.0,False,False,False,False,7.0,True,1.0,3.5,True,2.5,3.5,True,2.5,2.0,False,4.0,2.0,False,4.0,1.5,False,4.5,1.5,False,4.5
+P046,4th+,declared,mozzarella,Chicken Italia Chipolatas,2.0,2.0,12.0,False,False,False,False,6.6,False,4.6,3.5,True,1.5,3.5,True,1.5,2.5,True,0.5,2.5,True,0.5,2.5,True,0.5,2.5,True,0.5
+P054,4th+,declared,Fennel Seeds,Fennel Seed Tarallini,1.0,0.0,8.0,False,False,False,False,8.0,False,7.0,1.5,True,0.5,1.5,True,0.5,1.5,True,0.5,1.5,True,0.5,2.0,True,1.0,2.0,True,1.0
+P063,4th+,declared,maple syrup,Crunchy Canadian Maple Syrup,2.0,0.0,25.0,False,False,False,False,8.5,False,6.5,5.0,False,3.0,5.0,False,3.0,3.0,True,1.0,3.0,True,1.0,4.0,True,2.0,4.0,True,2.0
+P150,4th+,declared,Sonnenblumenkerne,Organic Crisp Bread,3.0,3.0,3.0,False,True,True,False,3.0,True,0.0,5.0,True,2.0,3.0,True,0.0,4.0,True,1.0,3.0,True,0.0,3.0,True,0.0,3.0,True,0.0
+P165,4th+,declared,salt,Organic Butter & Rapeseed Oil Spread,1.3,0.0,21.0,False,False,False,False,10.9,False,9.6,1.2,True,0.1,1.2,True,0.1,1.2,True,0.1,1.2,True,0.1,1.3,True,0.0,1.3,True,0.0
+P194,4th+,declared,salt,Le Petit Beurre,1.0,0.0,16.67,False,False,False,False,6.4,False,5.4,0.7,True,0.3,0.7,True,0.3,0.7,True,0.3,0.7,True,0.3,0.6,True,0.4,0.6,True,0.4
+P006,4th+,none,TYPICAL VALUES Energy Fat DARK CHOCOLATE CONTAINS COCOA SOLIDS,70% Dark Chocolate,70.0,0.0,16.67,True,False,False,False,6.8,False,63.2,0.0,False,70.0,0.0,False,70.0,0.0,False,70.0,0.0,False,70.0,0.0,False,70.0,0.0,False,70.0
+P017,4th+,none,Rice,Rice Pudding,9.0,0.0,25.0,False,False,False,False,10.9,True,1.9,6.5,True,2.5,6.5,True,2.5,9.0,True,0.0,9.0,True,0.0,8.0,True,1.0,8.0,True,1.0
+P021,4th+,none,Strawberry Purée,Strawberry Kefir,1.0,0.0,25.0,False,False,False,False,7.5,False,6.5,9.5,False,8.5,9.5,False,8.5,5.0,False,4.0,5.0,False,4.0,5.0,False,4.0,5.0,False,4.0
+P036,4th+,none,fat-reduced cocoa powder,Oreo Original Night Twist,4.5,0.0,20.0,False,False,False,False,6.2,True,1.7,4.0,True,0.5,4.0,True,0.5,5.0,True,0.5,5.0,True,0.5,4.2,True,0.3,4.2,True,0.3
+P107,4th+,none,Grains,JASON'S SOURDOUGH,5.0,0.0,20.0,False,False,False,False,7.4,True,2.4,2.5,True,2.5,2.5,True,2.5,4.0,True,1.0,4.0,True,1.0,4.0,True,1.0,4.0,True,1.0
+P171,4th+,none,sourdough,Original Sourdough Crispbread,12.0,0.0,25.0,False,False,False,False,9.6,True,2.4,10.5,True,1.5,10.5,True,1.5,10.0,True,2.0,10.0,True,2.0,10.0,True,2.0,10.0,True,2.0
+P181,4th+,none,Cocoa Solids,Ugandan dark chocolate,90.0,0.0,25.0,True,False,False,False,12.0,False,78.0,10.0,False,80.0,10.0,False,80.0,2.0,False,88.0,2.0,False,88.0,3.0,False,87.0,3.0,False,87.0

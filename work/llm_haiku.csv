@@ -1,0 +1,43 @@
+id,target,estimate_percent,raw_answer,model_id,cost_usd
+P001,banana,15.0,15.0,claude-haiku-5-5,0.000484
+P003,Cereals,42.0,42.0,claude-haiku-5-5,0.000533
+P005,roasted peanuts,96.5,96.5,claude-haiku-5-5,0.000475
+P006,TYPICAL VALUES Energy Fat DARK CHOCOLATE CONTAINS COCOA SOLIDS,0,0,claude-haiku-5-5,0.000524
+P008,Rapeseed Oil,75.0,75.0,claude-haiku-5-5,0.000608
+P009,Tomato,45,45,claude-haiku-5-5,0.000537
+P010,pork,82.0,82.0,claude-haiku-5-5,0.000470
+P017,Rice,6.5,6.5,claude-haiku-5-5,0.000514
+P019,Fresh cream,38.0,38.0,claude-haiku-5-5,0.000556
+P020,Mixed Seeds,14,14,claude-haiku-5-5,0.000549
+P021,Strawberry Purée,9.5,9.5,claude-haiku-5-5,0.000583
+P026,wheat,94,94,claude-haiku-5-5,0.000529
+P036,fat-reduced cocoa powder,4.0,4.0,claude-haiku-5-5,0.000556
+P037,green peas,3.5,3.5,claude-haiku-5-5,0.000656
+P046,mozzarella,3.5,3.5,claude-haiku-5-5,0.000530
+P054,Fennel Seeds,1.5,1.5,claude-haiku-5-5,0.000566
+P059,vegetables,14,14,claude-haiku-5-5,0.000501
+P063,maple syrup,5.0,5.0,claude-haiku-5-5,0.000533
+P068,MIXED SEEDS,6.0,6.0,claude-haiku-5-5,0.000536
+P069,Black Lentils,45,45,claude-haiku-5-5,0.000574
+P071,Steamed,90,90,claude-haiku-5-5,0.000816
+P074,wheat flakes,30,30,claude-haiku-5-5,0.000751
+P076,black pepper,1.0,1.0,claude-haiku-5-5,0.000505
+P093,EXTRA VIRGIN OLIVE OIL,3.0,3.0,claude-haiku-5-5,0.000500
+P107,Grains,2.5,2.5,claude-haiku-5-5,0.000536
+P118,Triple Concentrated Tomato Purée,10.0,10.0,claude-haiku-5-5,0.000594
+P122,corn,88,88,claude-haiku-5-5,0.000551
+P132,Sunflower Oil,22.5,22.5,claude-haiku-5-5,0.000591
+P133,Oat Flour,12,12,claude-haiku-5-5,0.000586
+P138,Beans,50,50,claude-haiku-5-5,0.000585
+P150,Sonnenblumenkerne,5,5,claude-haiku-5-5,0.001138
+P157,mixed seeds,11,11,claude-haiku-5-5,0.000543
+P161,Seed,4.5,4.5,claude-haiku-5-5,0.000546
+P165,salt,1.2,1.2,claude-haiku-5-5,0.000628
+P168,wheat flakes,15.0,15.0,claude-haiku-5-5,0.000569
+P171,sourdough,10.5,10.5,claude-haiku-5-5,0.000542
+P177,Wheat,94,94,claude-haiku-5-5,0.000598
+P181,Cocoa Solids,10,10,claude-haiku-5-5,0.000628
+P182,Haricot Beans,52.0,52.0,claude-haiku-5-5,0.000529
+P192,pumpkin,20.5,20.5,claude-haiku-5-5,0.000590
+P194,salt,0.7,0.7,claude-haiku-5-5,0.000552
+P196,OAT Flakes,40.0,40.0,claude-haiku-5-5,0.000553

@@ -1,0 +1,43 @@
+id,position_group,other_percent,target_position,target,name,brand
+P003,1st,declared,1,Cereals,Soft Bakes Blueberry,Belvita
+P008,1st,declared,1,Rapeseed Oil,Seriously good mayonnaise,Heinz
+P009,1st,declared,1,Tomato,SUN-RIPENED CHERRY TOMATO & BASIL,Heinz
+P069,1st,declared,1,Black Lentils,Tomatoey Lentils,Lidl
+P074,1st,declared,1,wheat flakes,FRUIT & FIBRE FRUITY CRUNCH,TESCO
+P138,1st,declared,1,Beans,"Baked Beans in a Rich, Thick, Tomatoey Sauce",Branston
+P196,1st,declared,1,OAT Flakes,Super Nutty Granola,Jordans
+P005,1st,none,1,roasted peanuts,Peanut Butter,Whole Earth
+P010,1st,none,1,pork,unsmoked back bacon rashers,Finnebrogue
+P019,1st,none,1,Fresh cream,Vanilla Ice Cream,Häagen-Dazs
+P026,1st,none,1,wheat,Original Weetabix,Weetabix
+P122,1st,none,1,corn,Proper corn sea salt,Proper
+P177,1st,none,1,Wheat,Weetabix,Weetabix
+P182,1st,none,1,Haricot Beans,Organic baked beans,mr organic
+P020,2nd-3rd,declared,3,Mixed Seeds,Seeded Sourdough Loaf,Marks & Spencer
+P068,2nd-3rd,declared,3,MIXED SEEDS,Wholemeal Seeded Loaf,Aldi
+P071,2nd-3rd,declared,2,Steamed,Wholegrain Basmati & Quinoa Rice,Tilda
+P076,2nd-3rd,declared,3,black pepper,Cracked Black Pepper Crispbread,RYVITA
+P133,2nd-3rd,declared,2,Oat Flour,Multigrain Hoops Cereal,Tesco
+P168,2nd-3rd,declared,2,wheat flakes,Three Nut Crunch,Kallø
+P192,2nd-3rd,declared,2,pumpkin,The Pumpkin & Spinach,Strong Roots
+P001,2nd-3rd,none,3,banana,fruit smoothie STRAWBERRIES BANANAS & APPLES,innocent
+P059,2nd-3rd,none,3,vegetables,VERY LOW SALT ORGANIC VEGETABLE STOCK CUBES,kallø
+P093,2nd-3rd,none,3,EXTRA VIRGIN OLIVE OIL,Ciabatta Rolls,Aldi Village Bakery
+P118,2nd-3rd,none,3,Triple Concentrated Tomato Purée,Baked Beans in a rich tomato sauce,NEWGATE
+P132,2nd-3rd,none,3,Sunflower Oil,ORIGINAL SALTED POTATO RINGS,Hula Hoops
+P157,2nd-3rd,none,3,mixed seeds,Superseed Farmhouse,Specially Selected
+P161,2nd-3rd,none,3,Seed,Superloaf,Modern Baker
+P037,4th+,declared,5,green peas,Sea Salt & Cider Vinegar Veggie Cakes,Kallø
+P046,4th+,declared,5,mozzarella,Chicken Italia Chipolatas,HECK
+P054,4th+,declared,5,Fennel Seeds,Fennel Seed Tarallini,Crosta & Mollica
+P063,4th+,declared,4,maple syrup,Crunchy Canadian Maple Syrup,Nature Valley
+P150,4th+,declared,6,Sonnenblumenkerne,Organic Crisp Bread,DR KARG'S
+P165,4th+,declared,4,salt,Organic Butter & Rapeseed Oil Spread,Yeo Valley
+P194,4th+,declared,6,salt,Le Petit Beurre,LU
+P006,4th+,none,6,TYPICAL VALUES Energy Fat DARK CHOCOLATE CONTAINS COCOA SOLIDS,70% Dark Chocolate,Moser Roth
+P017,4th+,none,4,Rice,Rice Pudding,Ambrosia
+P021,4th+,none,4,Strawberry Purée,Strawberry Kefir,Activia
+P036,4th+,none,5,fat-reduced cocoa powder,Oreo Original Night Twist,Oreo
+P107,4th+,none,5,Grains,JASON'S SOURDOUGH,JASON'S SOURDOUGH
+P171,4th+,none,4,sourdough,Original Sourdough Crispbread,Peter's Yard
+P181,4th+,none,4,Cocoa Solids,Ugandan dark chocolate,Sainsbury's
