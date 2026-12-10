@@ -27,7 +27,9 @@ I switched from pasting into a chat to scripted calls for time, recorded before 
 
 **Cost.** $0: calls ran on my Claude subscription via the Claude Code command line. Equivalent API price $1.31 (Haiku $0.02, Sonnet $0.47, Opus $0.82), plus one test call outside the sample.
 
-**Tools.** Claude Code wrote the scripts and helped draft this write-up. Criterion, sample design, exclusion rule and decision are mine. Code: github.com/krat7631/ingredient-percent-experiment
+**Tools.** Claude Code wrote the scripts and helped draft this write-up. Criterion, sample design, exclusion rule and decision are mine.
+
+**Code, data and pre-registration:** [github.com/krat7631/ingredient-percent-experiment](https://github.com/krat7631/ingredient-percent-experiment)
 
 ## 3. Results
 
